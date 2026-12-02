@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="iot_app_name">커넥티드</string>
+    <string name="iot_title">커넥티드</string>
+    <string name="iot_open">순정 앱 열기</string>
+    <string name="iot_stock_not_found">커넥티드 앱을 사용할 수 없습니다</string>
+    <string name="iot_on">켜짐</string>
+    <string name="iot_off">꺼짐</string>
+    <string name="iot_no_devices">연결된 기기를 불러오는 중…</string>
+    <string name="iot_pending">대기 중 %1$s건</string>
+    <!-- Placeholder default for the reusable iot_tile.xml layout; tiles are built dynamically at runtime. -->
+    <string name="iot_tile_lights">기기</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="music_app_name">USB 음악</string>
+    <string name="music_screen_title">USB 음악</string>
+    <string name="music_source_usb">USB</string>
+    <string name="music_source_bt">블루투스</string>
+    <string name="music_unknown_title">재생 중인 곡 없음</string>
+    <string name="music_cd_prev">이전</string>
+    <string name="music_cd_next">다음</string>
+    <string name="music_cd_play">재생</string>
+    <string name="music_cd_pause">일시정지</string>
+    <string name="music_cd_album_art">앨범 아트</string>
+</resources>

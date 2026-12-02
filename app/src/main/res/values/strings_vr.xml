@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="vr_app_name">음성 인식</string>
+    <string name="vr_title">음성 인식</string>
+    <string name="vr_start_voice">음성 시작</string>
+    <string name="vr_start_voice_hint">탭하여 시작</string>
+    <string name="vr_recent_commands">최근 명령</string>
+    <string name="vr_hint_navigate">"○○로 안내"</string>
+    <string name="vr_hint_call">"○○에게 전화"</string>
+    <string name="vr_hint_radio">"FM ○○ 틀어줘"</string>
+    <string name="vr_hint_climate">"온도 ○○도"</string>
+    <string name="vr_open_stock">순정 앱 열기</string>
+    <string name="vr_stock_not_found">순정 음성 앱을 찾을 수 없습니다</string>
+</resources>

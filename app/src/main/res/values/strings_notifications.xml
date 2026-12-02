@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="notifications_app_name">알림</string>
+    <string name="notifications_title">알림</string>
+    <string name="notifications_empty_title">알림 없음</string>
+    <string name="notifications_empty_subtitle">차량 알림 기능을 열어 최근 알림을 확인하세요.</string>
+    <string name="notifications_open">열기</string>
+    <string name="notifications_unavailable">알림 앱을 사용할 수 없습니다</string>
+</resources>

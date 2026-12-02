@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background"
+    android:paddingLeft="32dp"
+    android:paddingRight="32dp"
+    android:paddingTop="20dp"
+    android:paddingBottom="20dp">
+
+    <!-- Top bar: title (left) + clock (right) -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/bluetooth_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentLeft="true"
+            android:text="@string/bluetooth_title"
+            android:textColor="@color/text"
+            android:textSize="30sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/bluetooth_clock"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentRight="true"
+            android:layout_centerVertical="true"
+            android:text="--:--"
+            android:textColor="@color/text_secondary"
+            android:textSize="26sp" />
+    </RelativeLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="14dp"
+        android:layout_marginBottom="18dp"
+        android:background="@color/card_border" />
+
+    <!-- Master BT on/off toggle -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="@drawable/bluetooth_card_bg"
+        android:paddingLeft="22dp"
+        android:paddingRight="22dp"
+        android:paddingTop="16dp"
+        android:paddingBottom="16dp">
+
+        <ImageView
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@drawable/bluetooth_ic_bluetooth" />
+
+        <TextView
+            android:id="@+id/bluetooth_toggle_label"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginLeft="18dp"
+            android:text="@string/bluetooth_bt_off"
+            android:textColor="@color/text"
+            android:textSize="24sp" />
+
+        <!-- thumbTint/trackTint are API 21; omitted to keep lint NewApi clean on minSdk 19. -->
+        <Switch
+            android:id="@+id/bluetooth_bt_switch"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+    </LinearLayout>
+
+    <!-- Two columns: paired (left), available + scan (right) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="18dp"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:layout_marginRight="12dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/bluetooth_paired_devices"
+                android:textColor="@color/text_secondary"
+                android:textSize="18sp"
+                android:paddingBottom="10dp" />
+
+            <ListView
+                android:id="@+id/bluetooth_paired_list"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/bluetooth_card_bg"
+                android:divider="@color/card_border"
+                android:dividerHeight="1dp"
+                android:paddingLeft="8dp"
+                android:paddingRight="8dp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:layout_marginLeft="12dp">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingBottom="10dp">
+
+                <TextView
+                    android:id="@+id/bluetooth_available_label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentLeft="true"
+                    android:layout_centerVertical="true"
+                    android:text="@string/bluetooth_available_devices"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="18sp" />
+
+                <Button
+                    android:id="@+id/bluetooth_scan_button"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentRight="true"
+                    android:background="@drawable/bluetooth_pill_accent"
+                    android:text="@string/bluetooth_scan"
+                    android:textColor="@color/background"
+                    android:textStyle="bold"
+                    android:paddingLeft="28dp"
+                    android:paddingRight="28dp"
+                    android:minHeight="44dp" />
+            </RelativeLayout>
+
+            <ListView
+                android:id="@+id/bluetooth_available_list"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/bluetooth_card_bg"
+                android:divider="@color/card_border"
+                android:dividerHeight="1dp"
+                android:paddingLeft="8dp"
+                android:paddingRight="8dp" />
+        </LinearLayout>
+    </LinearLayout>
+
+</LinearLayout>

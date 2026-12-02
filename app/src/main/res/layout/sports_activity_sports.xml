@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background">
+
+    <!-- Top bar: title (left) + live clock HH:mm (right) -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="72dp"
+        android:paddingLeft="32dp"
+        android:paddingRight="32dp">
+
+        <TextView
+            android:id="@+id/sports_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentLeft="true"
+            android:layout_centerVertical="true"
+            android:drawableLeft="@drawable/sports_ic_sports"
+            android:drawablePadding="16dp"
+            android:gravity="center_vertical"
+            android:text="@string/sports_app_name"
+            android:textColor="@color/text"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/sports_clock"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentRight="true"
+            android:layout_centerVertical="true"
+            android:text="--:--"
+            android:textColor="@color/text_secondary"
+            android:textSize="22sp" />
+    </RelativeLayout>
+
+    <!-- Hairline divider -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/card_border" />
+
+    <!-- Content: summary cards -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal"
+        android:padding="32dp">
+
+        <LinearLayout style="@style/sports_Card" android:layout_marginRight="16dp">
+            <TextView style="@style/sports_CardLabel" android:text="@string/sports_summary_label" />
+            <TextView android:id="@+id/sports_summary" style="@style/sports_CardValue" android:text="@string/sports_summary_value" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/sports_Card" android:layout_marginRight="16dp">
+            <TextView style="@style/sports_CardLabel" android:text="@string/sports_session_label" />
+            <TextView android:id="@+id/sports_session" style="@style/sports_CardValue" android:text="@string/sports_session_value" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/sports_Card">
+            <TextView style="@style/sports_CardLabel" android:text="@string/sports_status_label" />
+            <TextView android:id="@+id/sports_status" style="@style/sports_CardValue" android:text="@string/sports_status_value" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Bottom bar: prominent Open fallback -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingLeft="32dp"
+        android:paddingRight="32dp"
+        android:paddingBottom="28dp">
+
+        <Button
+            android:id="@+id/sports_open_button"
+            android:layout_width="match_parent"
+            android:layout_height="72dp"
+            android:background="@drawable/sports_btn_accent"
+            android:text="@string/sports_open_stock"
+            android:textAllCaps="false"
+            android:textColor="@color/background"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+</LinearLayout>

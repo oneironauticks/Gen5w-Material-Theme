@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Framework-only dark theme (no AndroidX); Material-3-inspired look via hardcoded palette. -->
+    <style name="iot_AppTheme" parent="@android:style/Theme.Holo.NoActionBar">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowBackground">@color/background</item>
+    </style>
+</resources>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_app_name">설정</string>
+    <string name="settings_title">설정</string>
+
+    <string name="settings_cat_display">디스플레이</string>
+    <string name="settings_cat_sound">사운드</string>
+    <string name="settings_cat_general">일반</string>
+    <string name="settings_cat_about">정보</string>
+
+    <string name="settings_brightness">밝기</string>
+    <string name="settings_auto_brightness">자동 밝기</string>
+    <string name="settings_app_accent">앱 강조색</string>
+    <string name="settings_volume">미디어 음량</string>
+    <string name="settings_volume_system">시스템 · 안내음</string>
+    <string name="settings_volume_alarm">알람</string>
+    <string name="settings_night_mode">야간 모드</string>
+    <string name="settings_night_mode_hint">이 앱에만 적용됩니다.</string>
+
+    <string name="settings_about_model">모델</string>
+    <string name="settings_about_android">안드로이드 버전</string>
+    <string name="settings_about_build">빌드</string>
+    <string name="settings_about_resolution">해상도</string>
+</resources>

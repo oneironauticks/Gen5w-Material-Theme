@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="phone_app_name">전화</string>
+    <string name="phone_recent_calls">최근 통화</string>
+    <string name="phone_contacts">연락처</string>
+    <string name="phone_call">통화</string>
+    <string name="phone_end">종료</string>
+    <string name="phone_mute">음소거</string>
+    <string name="phone_open_stock">순정 다이얼러</string>
+    <string name="phone_no_recent">최근 통화가 없습니다</string>
+    <string name="phone_no_contacts">연락처가 없습니다</string>
+</resources>

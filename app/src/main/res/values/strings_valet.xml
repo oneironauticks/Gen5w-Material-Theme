@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="valet_app_name">발렛</string>
+    <string name="valet_title">발렛 모드</string>
+    <string name="valet_mode_label">발렛 모드</string>
+    <string name="valet_status_off">발렛 모드 꺼짐</string>
+    <string name="valet_status_on">발렛 모드 켜짐</string>
+    <string name="valet_open_stock">발렛 기능 열기</string>
+    <string name="valet_open_hint">차량 내장 발렛 기능(PIN 입력)을 엽니다</string>
+    <string name="valet_not_found">발렛 기능을 찾을 수 없습니다</string>
+</resources>

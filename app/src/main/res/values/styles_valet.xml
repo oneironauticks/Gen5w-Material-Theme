@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Framework (non-AndroidX) dark theme. Holo is a dark base available on API 19. -->
+<resources>
+    <style name="valet_ValetTheme" parent="@android:style/Theme.Holo.NoActionBar">
+        <item name="android:windowBackground">@color/background</item>
+    </style>
+</resources>

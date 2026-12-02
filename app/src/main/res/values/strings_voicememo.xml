@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="voicememo_app_name">음성 메모</string>
+    <string name="voicememo_title">음성 메모</string>
+    <string name="voicememo_tap_to_record">탭하여 녹음</string>
+    <string name="voicememo_recording">녹음 중…</string>
+    <string name="voicememo_no_memos">메모가 없습니다</string>
+    <string name="voicememo_play">재생</string>
+    <string name="voicememo_delete">삭제</string>
+    <string name="voicememo_record_failed">녹음을 시작할 수 없습니다</string>
+    <string name="voicememo_play_failed">재생할 수 없습니다</string>
+    <string name="voicememo_delete_failed">삭제할 수 없습니다</string>
+</resources>

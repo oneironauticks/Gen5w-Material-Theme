@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_app_name">Wi-Fi</string>
+    <string name="wifi_wifi">Wi-Fi</string>
+    <string name="wifi_hotspot">Hotspot</string>
+    <string name="wifi_networks">Networks</string>
+    <string name="wifi_connect">Connect</string>
+    <string name="wifi_cancel">Cancel</string>
+    <string name="wifi_password">Password</string>
+    <string name="wifi_open_stock">Open stock Wi-Fi</string>
+    <string name="wifi_no_networks">No networks. Turn Wi-Fi on and scan.</string>
+    <string name="wifi_scan">Scan</string>
+</resources>

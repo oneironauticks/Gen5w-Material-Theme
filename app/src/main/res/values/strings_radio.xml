@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="radio_app_name">라디오</string>
+    <string name="radio_title">라디오</string>
+    <string name="radio_band_fm">FM</string>
+    <string name="radio_band_am">AM</string>
+    <string name="radio_seek_down">이전 채널</string>
+    <string name="radio_seek_up">다음 채널</string>
+    <string name="radio_no_signal">--.-</string>
+    <!-- %1$d = slot number -->
+    <string name="radio_preset_empty">P%1$d</string>
+</resources>

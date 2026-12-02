@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="weather_app_name">Weather</string>
+    <string name="weather_condition_unknown">--</string>
+    <string name="weather_humidity">Humidity</string>
+    <string name="weather_wind">Wind</string>
+    <string name="weather_open_stock_weather">Open stock Weather</string>
+    <string name="weather_cd_condition">Weather condition</string>
+</resources>

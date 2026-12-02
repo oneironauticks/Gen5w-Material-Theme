@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="naturesound_app_name">자연의 소리</string>
+    <string name="naturesound_title">자연의 소리</string>
+    <string name="naturesound_now_playing_idle">재생 중 없음</string>
+    <string name="naturesound_play">재생</string>
+    <string name="naturesound_pause">일시정지</string>
+
+    <!-- Card labels, in CARD_INDEX order 0..11. -->
+    <string name="naturesound_cat_forest">숲</string>
+    <string name="naturesound_cat_rain">빗소리</string>
+    <string name="naturesound_cat_sea_wave">파도</string>
+    <string name="naturesound_cat_fireplace">장작불</string>
+    <string name="naturesound_cat_cafe">카페</string>
+    <string name="naturesound_cat_snow">눈</string>
+    <string name="naturesound_cat_autumn">가을</string>
+    <string name="naturesound_cat_spring">봄</string>
+    <string name="naturesound_cat_summer">여름</string>
+    <string name="naturesound_cat_winter">겨울</string>
+    <string name="naturesound_cat_city">도시</string>
+    <string name="naturesound_cat_space">우주</string>
+</resources>

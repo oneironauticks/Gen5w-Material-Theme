@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sports_app_name">스포츠</string>
+    <string name="sports_open_stock">순정 앱 열기</string>
+    <string name="sports_summary_label">스포츠 &amp; 주행 정보</string>
+    <string name="sports_summary_value">실시간 스포츠 및 주행 요약이 여기에 표시됩니다.</string>
+    <string name="sports_session_label">최근 세션</string>
+    <string name="sports_session_value">—</string>
+    <string name="sports_status_label">순정 앱</string>
+    <string name="sports_status_value">열기를 눌러 순정 기능을 실행하세요.</string>
+    <string name="sports_stock_unavailable">이 기기에서 순정 스포츠 앱을 사용할 수 없습니다.</string>
+</resources>

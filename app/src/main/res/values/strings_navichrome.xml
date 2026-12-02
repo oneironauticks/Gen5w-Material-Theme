@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="navichrome_app_name">Navi Chrome</string>
+    <string name="navichrome_overlay_enabled">Overlay enabled</string>
+    <string name="navichrome_always_show">Always show (ignore navi gating)</string>
+    <string name="navichrome_title_default">Not playing</string>
+    <string name="navichrome_artist_default">&#8211;</string>
+    <string name="navichrome_source_usb">USB</string>
+    <string name="navichrome_source_bt">BT</string>
+</resources>

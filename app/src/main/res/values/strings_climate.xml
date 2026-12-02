@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="climate_app_name">Climate</string>
+    <string name="climate_title">Climate</string>
+    <string name="climate_view_only">View only</string>
+    <string name="climate_driver">Driver</string>
+    <string name="climate_passenger">Passenger</string>
+    <string name="climate_fan">Fan</string>
+    <string name="climate_ac">A/C</string>
+    <string name="climate_auto">AUTO</string>
+    <string name="climate_defrost">DEFROST</string>
+    <string name="climate_seat_heat">Seat heat</string>
+    <string name="climate_seat_vent">Seat vent</string>
+    <string name="climate_temp_placeholder">--°</string>
+    <string name="climate_fallback_message">Climate data service unavailable</string>
+    <string name="climate_open_stock">Open stock Climate</string>
+</resources>
