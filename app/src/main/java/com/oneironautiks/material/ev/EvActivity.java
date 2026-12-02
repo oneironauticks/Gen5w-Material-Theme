@@ -12,7 +12,7 @@ import android.util.Log;
 import android.view.View;
 import android.widget.Button;
 import android.widget.TextView;
-import android.widget.Toast;
+import com.oneironautiks.material.Ui;
 
 /**
  * EV read-only dashboard, fed by the stock broadcasts (reversed: _build/spec/live-interfaces-spec.md):
@@ -102,6 +102,6 @@ public class EvActivity extends BaseScreenActivity {
     private void openStock() {
         Intent i = getPackageManager().getLaunchIntentForPackage(STOCK_PKG);
         if (i != null) startActivity(i);
-        else Toast.makeText(this, R.string.ev_stock_not_found, Toast.LENGTH_SHORT).show();
+        else Ui.toast(this, R.string.ev_stock_not_found);
     }
 }

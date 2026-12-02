@@ -20,7 +20,7 @@ import android.widget.BaseAdapter;
 import android.widget.ImageButton;
 import android.widget.ListView;
 import android.widget.TextView;
-import android.widget.Toast;
+import com.oneironautiks.material.Ui;
 
 import java.io.File;
 import java.io.IOException;
@@ -140,7 +140,7 @@ public class VoiceMemoActivity extends BaseScreenActivity {
         } catch (IOException | RuntimeException e) {
             Log.e(TAG, "record start failed", e);
             r.release();
-            Toast.makeText(this, R.string.voicememo_record_failed, Toast.LENGTH_SHORT).show();
+            Ui.toast(this, R.string.voicememo_record_failed);
             return;
         }
 
@@ -191,7 +191,7 @@ public class VoiceMemoActivity extends BaseScreenActivity {
         } catch (IOException | RuntimeException e) {
             Log.e(TAG, "playback failed", e);
             p.release();
-            Toast.makeText(this, R.string.voicememo_play_failed, Toast.LENGTH_SHORT).show();
+            Ui.toast(this, R.string.voicememo_play_failed);
             return;
         }
         p.setOnCompletionListener(new MediaPlayer.OnCompletionListener() {
@@ -288,7 +288,7 @@ public class VoiceMemoActivity extends BaseScreenActivity {
                 @Override public void onClick(View v) {
                     stopPlayback();
                     if (!file.delete()) {
-                        Toast.makeText(VoiceMemoActivity.this, R.string.voicememo_delete_failed, Toast.LENGTH_SHORT).show();
+                        Ui.toast(VoiceMemoActivity.this, R.string.voicememo_delete_failed);
                     }
                     refreshList();
                 }

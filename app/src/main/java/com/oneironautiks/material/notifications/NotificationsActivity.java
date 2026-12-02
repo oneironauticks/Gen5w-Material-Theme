@@ -24,7 +24,7 @@ import android.widget.ArrayAdapter;
 import android.widget.Button;
 import android.widget.ListView;
 import android.widget.TextView;
-import android.widget.Toast;
+import com.oneironautiks.material.Ui;
 
 import java.text.SimpleDateFormat;
 import java.util.ArrayList;
@@ -218,6 +218,6 @@ public class NotificationsActivity extends BaseScreenActivity {
         }
 
         Log.w(TAG, "No launchable entry for " + STOCK_PKG);
-        Toast.makeText(this, R.string.notifications_unavailable, Toast.LENGTH_SHORT).show();
+        Ui.toast(this, R.string.notifications_unavailable);
     }
 }

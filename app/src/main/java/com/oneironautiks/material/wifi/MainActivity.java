@@ -28,7 +28,7 @@ import android.widget.ImageView;
 import android.widget.ListView;
 import android.widget.Switch;
 import android.widget.TextView;
-import android.widget.Toast;
+import com.oneironautiks.material.Ui;
 
 import java.lang.reflect.Method;
 import java.util.ArrayList;
@@ -216,13 +216,13 @@ public class MainActivity extends BaseScreenActivity {
         }
         int netId = wifi.addNetwork(conf);
         if (netId == -1) {
-            Toast.makeText(this, "Could not add " + ssid, Toast.LENGTH_SHORT).show();
+            Ui.toast(this, "Could not add " + ssid);
             return;
         }
         wifi.disconnect();
         wifi.enableNetwork(netId, true);
         wifi.reconnect();
-        Toast.makeText(this, "Connecting to " + ssid, Toast.LENGTH_SHORT).show();
+        Ui.toast(this, "Connecting to " + ssid);
     }
 
     // ---- Hotspot (tethering) : hidden APIs via reflection ----
@@ -240,7 +240,7 @@ public class MainActivity extends BaseScreenActivity {
             m.invoke(wifi, null, enabled); // null config -> keep current AP config
         } catch (Exception e) {
             Log.w(TAG, "setWifiApEnabled unavailable", e);
-            Toast.makeText(this, "Hotspot not available", Toast.LENGTH_SHORT).show();
+            Ui.toast(this, "Hotspot not available");
         }
         updateHotspotStateLabel();
         syncToggles();
@@ -271,7 +271,7 @@ public class MainActivity extends BaseScreenActivity {
         if (i != null) {
             startActivity(i);
         } else {
-            Toast.makeText(this, "Stock Wi-Fi not found", Toast.LENGTH_SHORT).show();
+            Ui.toast(this, "Stock Wi-Fi not found");
         }
     }
 

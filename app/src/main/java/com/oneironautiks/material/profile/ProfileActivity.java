@@ -27,7 +27,7 @@ import android.widget.EditText;
 import android.widget.LinearLayout;
 import android.widget.Switch;
 import android.widget.TextView;
-import android.widget.Toast;
+import com.oneironautiks.material.Ui;
 
 import java.text.SimpleDateFormat;
 import java.util.ArrayList;
@@ -274,7 +274,7 @@ public class ProfileActivity extends BaseScreenActivity {
 
     private void deleteProfile(int index) {
         if (profiles.size() <= 1) {
-            Toast.makeText(this, R.string.profile_delete_last, Toast.LENGTH_SHORT).show();
+            Ui.toast(this, R.string.profile_delete_last);
             return;
         }
         profiles.remove(index);
@@ -296,13 +296,11 @@ public class ProfileActivity extends BaseScreenActivity {
                     if (i != null) {
                         startActivity(i);
                     } else {
-                        Toast.makeText(ProfileActivity.this,
-                                R.string.profile_stock_unavailable, Toast.LENGTH_SHORT).show();
+                        Ui.toast(ProfileActivity.this, R.string.profile_stock_unavailable);
                     }
                 } catch (Exception e) {
                     Log.w(TAG, "openStock failed", e);
-                    Toast.makeText(ProfileActivity.this,
-                            R.string.profile_stock_unavailable, Toast.LENGTH_SHORT).show();
+                    Ui.toast(ProfileActivity.this, R.string.profile_stock_unavailable);
                 }
             }
         });

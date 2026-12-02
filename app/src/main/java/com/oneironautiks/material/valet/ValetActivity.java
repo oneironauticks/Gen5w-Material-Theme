@@ -26,7 +26,7 @@ import android.widget.Button;
 import android.widget.CompoundButton;
 import android.widget.Switch;
 import android.widget.TextView;
-import android.widget.Toast;
+import com.oneironautiks.material.Ui;
 
 import java.text.SimpleDateFormat;
 import java.util.Date;
@@ -200,7 +200,7 @@ public class ValetActivity extends BaseScreenActivity {
 
         if (launch == null) {
             Log.w(TAG, "No launchable stock valet activity found");
-            Toast.makeText(this, R.string.valet_not_found, Toast.LENGTH_LONG).show();
+            Ui.toastLong(this, R.string.valet_not_found);
             return;
         }
 
@@ -208,7 +208,7 @@ public class ValetActivity extends BaseScreenActivity {
             startActivity(launch);
         } catch (ActivityNotFoundException e) {
             Log.w(TAG, "Failed to start stock valet", e);
-            Toast.makeText(this, R.string.valet_not_found, Toast.LENGTH_LONG).show();
+            Ui.toastLong(this, R.string.valet_not_found);
         }
     }
 }

@@ -23,7 +23,7 @@ import android.widget.ImageView;
 import android.widget.ListView;
 import android.widget.Switch;
 import android.widget.TextView;
-import android.widget.Toast;
+import com.oneironautiks.material.Ui;
 
 import java.text.SimpleDateFormat;
 import java.util.ArrayList;
@@ -336,11 +336,11 @@ public class BluetoothActivity extends BaseScreenActivity {
         try {
             Boolean ok = (Boolean) BluetoothDevice.class.getMethod("removeBond").invoke(device);
             if (ok == null || !ok) {
-                Toast.makeText(this, R.string.bluetooth_unpair_failed, Toast.LENGTH_SHORT).show();
+                Ui.toast(this, R.string.bluetooth_unpair_failed);
             }
             // ACTION_BOND_STATE_CHANGED refreshes the list on success.
         } catch (Exception e) {
-            Toast.makeText(this, R.string.bluetooth_unpair_failed, Toast.LENGTH_SHORT).show();
+            Ui.toast(this, R.string.bluetooth_unpair_failed);
         }
     }
 
@@ -402,8 +402,7 @@ public class BluetoothActivity extends BaseScreenActivity {
                         mAdapter.cancelDiscovery();
                         // createBond() is public since API 19.
                         if (!device.createBond()) {
-                            Toast.makeText(BluetoothActivity.this,
-                                    R.string.bluetooth_state_disconnected, Toast.LENGTH_SHORT).show();
+                            Ui.toast(BluetoothActivity.this, R.string.bluetooth_state_disconnected);
                         }
                     }
                 });

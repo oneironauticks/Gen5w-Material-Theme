@@ -24,7 +24,7 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.widget.LinearLayout;
 import android.widget.TextView;
-import android.widget.Toast;
+import com.oneironautiks.material.Ui;
 
 import java.text.SimpleDateFormat;
 import java.util.Date;
@@ -264,7 +264,7 @@ public class ConnectedActivity extends BaseScreenActivity {
         if (launch != null) {
             try { startActivity(launch); return; } catch (Exception e) { Log.w(TAG, "start stock IoT", e); }
         }
-        Toast.makeText(this, R.string.iot_stock_not_found, Toast.LENGTH_LONG).show();
+        Ui.toastLong(this, R.string.iot_stock_not_found);
     }
 
     private static final class Device {

@@ -12,7 +12,7 @@ import android.widget.HorizontalScrollView;
 import android.widget.ImageView;
 import android.widget.LinearLayout;
 import android.widget.TextView;
-import android.widget.Toast;
+import com.oneironautiks.material.Ui;
 
 import java.util.Date;
 
@@ -153,7 +153,7 @@ public class AppsMenuActivity extends Activity {
                     in.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
                     startActivity(in);
                 } catch (Exception e) {
-                    Toast.makeText(AppsMenuActivity.this, "설치되지 않음", Toast.LENGTH_SHORT).show();
+                    Ui.toast(AppsMenuActivity.this, "설치되지 않음");
                 }
             }
         };

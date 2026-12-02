@@ -17,7 +17,7 @@ import android.os.Handler;
 import android.util.Log;
 import android.view.View;
 import android.widget.TextView;
-import android.widget.Toast;
+import com.oneironautiks.material.Ui;
 
 import java.text.SimpleDateFormat;
 import java.util.Date;
@@ -166,6 +166,6 @@ public class VoicerecognitionActivity extends BaseScreenActivity {
                 Log.w(TAG, "failed to launch stock vr app", e);
             }
         }
-        Toast.makeText(this, R.string.vr_stock_not_found, Toast.LENGTH_SHORT).show();
+        Ui.toast(this, R.string.vr_stock_not_found);
     }
 }

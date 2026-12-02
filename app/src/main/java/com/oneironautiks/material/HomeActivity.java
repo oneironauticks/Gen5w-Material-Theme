@@ -84,7 +84,7 @@ public class HomeActivity extends Activity {
 
     @Override protected void onCreate(Bundle b) {
         super.onCreate(b);
-        armCrashRecovery(); // set first: even a failure below then recovers to the launcher picker
+        if (!BuildConfig.DEV) armCrashRecovery(); // release only; dev builds surface crashes
         LinearLayout root = new LinearLayout(this);
         root.setOrientation(LinearLayout.VERTICAL);
         root.setBackgroundColor(BG);

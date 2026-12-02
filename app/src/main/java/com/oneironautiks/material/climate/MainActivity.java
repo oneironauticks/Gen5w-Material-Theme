@@ -16,7 +16,7 @@ import android.view.Gravity;
 import android.view.View;
 import android.widget.LinearLayout;
 import android.widget.TextView;
-import android.widget.Toast;
+import com.oneironautiks.material.Ui;
 
 import java.util.Date;
 
@@ -91,7 +91,7 @@ public class MainActivity extends BaseScreenActivity {
     // ---- control ----
     private void send(int code, String name) {
         if (code < 0) {
-            Toast.makeText(this, name + ": 코드 미확정 (물리버튼을 눌러 로그 확인)", Toast.LENGTH_SHORT).show();
+            Ui.toast(this, name + ": 코드 미확정 (물리버튼을 눌러 로그 확인)");
             Log.i(TAG, "control " + name + " has no KEY_VALUE yet; press the physical button and read the logged code");
             return;
         }
